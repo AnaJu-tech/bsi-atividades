@@ -1,0 +1,23 @@
+#🔔 Central de Notificações (LPOO)
+
+> Sistema acadêmico desenvolvido em **Java** para a disciplina de Linguagem de Programação Orientada a Objetos (LPOO), focado no gerenciamento, envio e controle de diferentes tipos de notificações (WhatsApp, E-mail, Telegram e SMS).
+
+---
+
+## 🚀 Sobre o Projeto
+
+Este projeto tem como objetivo principal aplicar os pilares da **Programação Orientada a Objetos (POO)**, com foco na implementação de interfaces, contratos de comportamento, métodos `default`.
+
+A aplicação simula uma **Central de Notificações** capaz de processar e despachar mensagens por múltiplos canais de comunicação, garantindo flexibilidade e extensibilidade para novos tipos de alertas.
+
+---
+
+## 🛠️ Tecnologias e Ferramentas
+
+* **Linguagem:** Java
+* **Ambiente de Desenvolvimento:** Visual Studio Code
+* **Controle de Versão:** Git e GitHub
+
+---
+
+Desenvolvido por Ana Júlia Martins Silva, estudante de Sistemas de Informação (2º Período).
